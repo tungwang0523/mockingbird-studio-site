@@ -1,49 +1,53 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
+import StudioLayout from '../layouts/StudioLayout.astro';
 ---
 
-<BaseLayout>
-  <header class="nav">
-    <a class="nav__brand" href="/">Mockingbird Studio</a>
-    <nav class="nav__links" aria-label="Primary">
-      <a href="/about">About Us</a>
-      <a href="https://tung.mockingbird.team" rel="external">Tung’s Website</a>
-      <a href="https://expocraft.mockingbird.team" rel="external">ExpoCraft Project</a>
-    </nav>
-  </header>
-
-  <main>
-    <section class="hero">
-      <h1>A Team of Curious Creators</h1>
-      <a class="btn" href="/about">About Us</a>
-    </section>
-
-    <section class="band">
-      <img class="band__figure" src="/img/ellipse-3.png" alt="" />
-      <div class="band__body">
-        <h2>Tung Wang, a learner.</h2>
-        <a class="btn btn--dark" href="https://tung.mockingbird.team" rel="external"
-          >Tung’s Website</a
-        >
-      </div>
-    </section>
-
-    <section class="band">
-      <div class="band__body">
-        <h2>Rebuild EXPO 2010 in Minecraft</h2>
-        <a class="btn btn--dark" href="https://expocraft.mockingbird.team" rel="external"
-          >ExpoCraft Project</a
-        >
-      </div>
-      <img class="band__figure" src="/img/ellipse-4.png" alt="" />
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div>
-      <strong>Mockingbird Studio</strong>
-      <p><a href="mailto:mockingbird_studio@mockingbird.team">mockingbird_studio@mockingbird.team</a></p>
+<StudioLayout
+  title="Mockingbird Studio"
+  description="The studio of Tung Wang. Design, research and digital reconstruction."
+>
+  <section class="portfolio-section">
+    <div class="portfolio-section__head">
+      <span>01</span>
+      <h2>
+        <img
+          src="https://tung.mockingbird.team/favicon.svg"
+          alt="Tung’s"
+          width="512"
+          height="512"
+        />
+      </h2>
     </div>
-    <p class="footer__copy">©Mockingbird Studio, All Rights Reserved.</p>
-  </footer>
-</BaseLayout>
+    <p class="portfolio-statement portfolio-statement--small">
+      The personal website of Tung Wang, Founder of Mockingbird Studio.
+    </p>
+    <a class="studio-link" href="https://tung.mockingbird.team" rel="external">
+      tung.mockingbird.team <span aria-hidden="true">↗</span>
+    </a>
+  </section>
+
+  <section class="portfolio-section">
+    <div class="portfolio-section__head"><span>02</span><h2>Why we called Mockingbird?</h2></div>
+    <p class="portfolio-copy portfolio-copy--flush">
+      In high school English class, Tung Wang met the word “mockingbird”. When the teacher
+      explained its Chinese name, “嘲鸫” (zhāo dōng), it sounded almost exactly like his own
+      name — and “嘲鸫” gradually became one of his nicknames.
+    </p>
+    <p class="portfolio-copy portfolio-copy--flush">
+      The mockingbird is not a beautiful bird, but its musical gift makes up for it. Its song
+      runs like ever-changing, pleasant flowing water — after repeating one lovely tune, it
+      picks up another, and every song borrows tones from the world around it. It finds beauty
+      in its surroundings and expresses it in its own way; once it has mastered one, it
+      discovers another. That is exactly what he loves to do — so gradually he accepted the
+      nickname and adopted it as his pen name.
+    </p>
+    <p class="portfolio-copy portfolio-copy--flush">
+      The “correct” reading of 嘲鸫 is “cháo dōng”, but as a pseudonym he prefers “zhāo dōng”.
+      One reason is that it rhymes with his name; another is the character’s meanings — read
+      “cháo” it means to mock, read “zhāo” it can mean to attract, or a jumble of sounds.
+      Neither reading is flattering on its own, but understood as “a thrush that attracts the
+      beauty around it”, or “a thrush that keeps singing amid the noise”, it suits him well.
+    </p>
+  </section>
+
+</StudioLayout>

@@ -1,0 +1,139 @@
+---
+import BaseLayout from './BaseLayout.astro';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+const headTitle = title === 'Mockingbird Studio' ? title : `${title} - Mockingbird Studio`;
+const titleLines = title.split(' ');
+---
+
+<BaseLayout title={headTitle} description={description}>
+  <div class="page portfolio-page portfolio-page--studio">
+    <main class="portfolio-main">
+      <header class="portfolio-identity">
+        <div class="portfolio-identity__inner">
+          <h1>
+            {titleLines.map((line) => <span>{line}</span>)}
+          </h1>
+        </div>
+      </header>
+
+      <slot />
+    </main>
+
+    <Footer />
+  </div>
+</BaseLayout>
+
+<style is:global>
+  .portfolio-page--studio {
+    --theme: #002fa7;
+    --next-theme: #002fa7;
+    background: #ffffff;
+    font-family: 'Space Grotesk', 'Inter', sans-serif;
+  }
+
+  .portfolio-page--studio .portfolio-main {
+    padding-top: 0;
+  }
+
+  .portfolio-page--studio .portfolio-identity {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+    margin-bottom: 0;
+    padding: clamp(42px, 6vw, 86px) 0 clamp(48px, 7vw, 96px);
+    background: var(--theme);
+    color: #ffffff;
+  }
+
+  .portfolio-page--studio .portfolio-identity__inner {
+    max-width: var(--page-content-width);
+    margin: 0 auto;
+    padding: 0 clamp(20px, 4vw, 54px);
+  }
+
+  .portfolio-page--studio .portfolio-identity h1 span {
+    display: block;
+  }
+
+  .portfolio-page--studio .site-footer {
+    background-color: #ffffff;
+    border-top: 1px solid #94918f;
+    color: #121418;
+  }
+
+  .portfolio-page--studio .site-footer .site-footer__brand,
+  .portfolio-page--studio .site-footer .site-footer__nav a,
+  .portfolio-page--studio .site-footer .site-footer__meta {
+    color: #121418;
+  }
+
+  .portfolio-page--studio .site-footer__mention {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    max-width: var(--page-content-width);
+    margin: 0 auto;
+    padding: 44px clamp(20px, 4vw, 64px);
+    text-align: center;
+  }
+
+  .portfolio-page--studio .site-footer__mention .mention__name {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.085em;
+  }
+
+  .portfolio-page--studio .site-footer__mention .mention__role {
+    display: block;
+    font-size: 13px;
+    line-height: 1.4;
+  }
+
+  .portfolio-page--studio .site-footer__mention .mention__role a {
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .portfolio-page--studio .site-footer__mention .mention__details {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-top: 14px;
+  }
+
+  .portfolio-page--studio .site-footer__mention .mention__details small {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+
+  .portfolio-page--studio .portfolio-section__head h2 img {
+    width: clamp(72px, 9vw, 120px);
+    height: auto;
+    display: block;
+  }
+
+  .studio-link {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 10px;
+    margin-top: 26px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(17px, 1.8vw, 22px);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    text-decoration: none;
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 2px;
+  }
+</style>
