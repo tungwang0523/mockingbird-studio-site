@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout>
+  <header class="nav">
+    <a class="nav__brand" href="/">Mockingbird Studio</a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="/about">About Us</a>
+      <a href="https://tung.mockingbird.team" rel="external">Tung’s Website</a>
+      <a href="https://expocraft.mockingbird.team" rel="external">ExpoCraft Project</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>A Team of Curious Creators</h1>
+      <a class="btn" href="/about">About Us</a>
+    </section>
+
+    <section class="band">
+      <img class="band__figure" src="/img/ellipse-3.png" alt="" />
+      <div class="band__body">
+        <h2>Tung Wang, a learner.</h2>
+        <a class="btn btn--dark" href="https://tung.mockingbird.team" rel="external"
+          >Tung’s Website</a
+        >
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="band__body">
+        <h2>Rebuild EXPO 2010 in Minecraft</h2>
+        <a class="btn btn--dark" href="https://expocraft.mockingbird.team" rel="external"
+          >ExpoCraft Project</a
+        >
+      </div>
+      <img class="band__figure" src="/img/ellipse-4.png" alt="" />
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <strong>Mockingbird Studio</strong>
+      <p><a href="mailto:mockingbird_studio@mockingbird.team">mockingbird_studio@mockingbird.team</a></p>
+    </div>
+    <p class="footer__copy">©Mockingbird Studio, All Rights Reserved.</p>
+  </footer>
+</BaseLayout>

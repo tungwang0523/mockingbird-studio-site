@@ -1,0 +1,44 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="About" description="A team of curious creators.">
+  <header class="nav">
+    <a class="nav__brand" href="/">Mockingbird Studio</a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="/about" aria-current="page">About Us</a>
+      <a href="https://tung.mockingbird.team" rel="external">Tung’s Website</a>
+      <a href="https://expocraft.mockingbird.team" rel="external">ExpoCraft Project</a>
+    </nav>
+  </header>
+
+  <main class="about">
+    <h1>About Mockingbird Studio</h1>
+    <p class="about__lead">A team of curious creators.</p>
+    <section class="about__member">
+      <h2>Tung Wang, a learner.</h2>
+      <p>
+        Tung Wang is an interdisciplinary researcher and designer. His personal website collects
+        research, work and writing.
+      </p>
+      <a class="btn btn--dark" href="https://tung.mockingbird.team" rel="external"
+        >Tung’s Website</a
+      >
+    </section>
+    <section class="about__member">
+      <h2>Rebuild EXPO 2010 in Minecraft</h2>
+      <p>A digital reconstruction and public archive of Expo 2010 Shanghai in Minecraft.</p>
+      <a class="btn btn--dark" href="https://expocraft.mockingbird.team" rel="external"
+        >ExpoCraft Project</a
+      >
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div>
+      <strong>Mockingbird Studio</strong>
+      <p><a href="mailto:mockingbird_studio@mockingbird.team">mockingbird_studio@mockingbird.team</a></p>
+    </div>
+    <p class="footer__copy">©Mockingbird Studio, All Rights Reserved.</p>
+  </footer>
+</BaseLayout>
