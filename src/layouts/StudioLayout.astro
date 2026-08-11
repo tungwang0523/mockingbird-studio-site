@@ -64,7 +64,7 @@ const titleLines = title.split(' ');
 
   .portfolio-page--studio .site-footer {
     background-color: #ffffff;
-    border-top: 1px solid #94918f;
+    border-top: 0;
     color: #121418;
   }
 
@@ -77,12 +77,12 @@ const titleLines = title.split(' ');
   .portfolio-page--studio .site-footer__mention {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: flex-start;
     gap: 8px;
     max-width: var(--page-content-width);
     margin: 0 auto;
     padding: 44px clamp(20px, 4vw, 64px);
-    text-align: center;
+    text-align: left;
   }
 
   .portfolio-page--studio .site-footer__mention .mention__name {
