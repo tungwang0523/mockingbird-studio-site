@@ -16,5 +16,10 @@
     "@astrojs/sitemap": "^3.7.2",
     "astro": "^6.4.2",
     "sass": "^1.100.0"
+  },
+  "allowScripts": {
+    "@parcel/watcher@2.6.0": true,
+    "esbuild@0.27.7": true,
+    "sharp@0.34.5": true
   }
 }
