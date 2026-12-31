@@ -47,7 +47,7 @@ const titleLines = title.split(' ');
     margin-left: calc(50% - 50vw);
     margin-right: calc(50% - 50vw);
     margin-bottom: 0;
-    padding: clamp(42px, 6vw, 86px) 0 clamp(48px, 7vw, 96px);
+    padding: clamp(28px, 3.8vw, 48px) 0 clamp(32px, 4.2vw, 54px);
     background: var(--theme);
     color: #ffffff;
   }
@@ -58,13 +58,41 @@ const titleLines = title.split(' ');
     padding: 0 clamp(20px, 4vw, 54px);
   }
 
+  .portfolio-page--studio .portfolio-identity h1 {
+    font-size: clamp(42px, 5vw, 68px);
+    line-height: 0.94;
+    letter-spacing: -0.04em;
+  }
+
   .portfolio-page--studio .portfolio-identity h1 span {
     display: block;
   }
 
+  .portfolio-page--studio .portfolio-section {
+    margin: clamp(40px, 5vw, 64px) 0;
+  }
+
+  .portfolio-page--studio .portfolio-section + .portfolio-section {
+    margin-top: 0;
+    padding-top: clamp(40px, 5vw, 64px);
+    border-top: 1px solid rgba(18, 20, 24, 0.08);
+  }
+
+  .portfolio-page--studio .portfolio-section__head {
+    margin-bottom: clamp(14px, 1.8vw, 20px);
+  }
+
+  .portfolio-page--studio .portfolio-statement--small {
+    margin: 0;
+    max-width: 62ch;
+    font-size: clamp(16px, 1.55vw, 20px);
+    line-height: 1.5;
+    text-wrap: pretty;
+  }
+
   .portfolio-page--studio .site-footer {
     background-color: #ffffff;
-    border-top: 0;
+    border-top: 1px solid rgba(18, 20, 24, 0.12);
     color: #121418;
   }
 
@@ -74,28 +102,68 @@ const titleLines = title.split(' ');
     color: #121418;
   }
 
+  .portfolio-page--studio .site-footer__grid {
+    display: grid;
+    grid-template-columns: minmax(220px, 0.85fr) minmax(0, 1.35fr);
+    gap: clamp(28px, 5vw, 72px);
+    align-items: start;
+    max-width: var(--page-content-width);
+    margin: 0 auto;
+    padding: 36px clamp(20px, 4vw, 54px) 44px;
+    text-align: left;
+  }
+
   .portfolio-page--studio .site-footer__mention {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 8px;
-    max-width: var(--page-content-width);
-    margin: 0 auto;
-    padding: 44px clamp(20px, 4vw, 64px);
+    gap: 6px;
+    margin: 0;
+    padding: 0;
     text-align: left;
+  }
+
+  .portfolio-page--studio .site-footer__story {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .portfolio-page--studio .site-footer__story h3 {
+    margin: 0 0 2px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: #121418;
+  }
+
+  .portfolio-page--studio .site-footer__story p {
+    margin: 0;
+    font-family: 'Inter', 'Tung Sans CJK', sans-serif;
+    font-size: 12px;
+    line-height: 1.55;
+    color: rgba(18, 20, 24, 0.72);
+  }
+
+  @media screen and (max-width: 768px) {
+    .portfolio-page--studio .site-footer__grid {
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
   }
 
   .portfolio-page--studio .site-footer__mention .mention__name {
     font-family: 'Space Grotesk', sans-serif;
-    font-size: 40px;
+    font-size: 26px;
     font-weight: 700;
     line-height: 1.1;
-    letter-spacing: -0.085em;
+    letter-spacing: -0.06em;
   }
 
   .portfolio-page--studio .site-footer__mention .mention__role {
     display: block;
-    font-size: 13px;
+    font-size: 12px;
     line-height: 1.4;
   }
 
@@ -109,27 +177,31 @@ const titleLines = title.split(' ');
     display: flex;
     flex-direction: column;
     gap: 2px;
-    margin-top: 14px;
+    margin-top: 12px;
   }
 
   .portfolio-page--studio .site-footer__mention .mention__details small {
-    font-size: 12px;
+    font-size: 11px;
     line-height: 1.4;
   }
 
   .portfolio-page--studio .portfolio-section__head h2 img {
-    width: clamp(72px, 9vw, 120px);
+    width: clamp(54px, 5.5vw, 72px);
     height: auto;
     display: block;
+  }
+
+  .portfolio-page--studio .portfolio-section__head h2 img.studio-mark--wide {
+    width: clamp(190px, 21vw, 250px);
   }
 
   .studio-link {
     display: inline-flex;
     align-items: baseline;
-    gap: 10px;
-    margin-top: 26px;
+    gap: 8px;
+    margin-top: 14px;
     font-family: 'Space Grotesk', sans-serif;
-    font-size: clamp(17px, 1.8vw, 22px);
+    font-size: clamp(14px, 1.3vw, 16px);
     font-weight: 600;
     letter-spacing: -0.02em;
     text-decoration: none;
