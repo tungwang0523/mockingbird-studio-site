@@ -1,5 +1,8 @@
 ---
-const year = new Date().getFullYear();
+const year = new Intl.DateTimeFormat('en-US', {
+  timeZone: 'Asia/Shanghai',
+  year: 'numeric',
+}).format(new Date());
 ---
 
 <footer class="site-footer">
